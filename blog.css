@@ -1,2 +1,3 @@
 .movie_head i{float: right;}
 .movie_text span{color: red;}
+.book img{img: 100%; max-width: 200px; aspect-ratio: 2 / 3; object-fit:cover;}
